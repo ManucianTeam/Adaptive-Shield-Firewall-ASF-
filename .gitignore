@@ -1,1 +1,185 @@
-node_modules
+# =========================
+
+# DEPENDENCIES
+
+# =========================
+
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# =========================
+
+# BUILD OUTPUTS
+
+# =========================
+
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+storybook-static/
+
+# =========================
+
+# TYPESCRIPT
+
+# =========================
+
+*.tsbuildinfo
+
+# =========================
+
+# ENVIRONMENT
+
+# =========================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+# =========================
+
+# LOGS
+
+# =========================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+
+# RUNTIME / PID
+
+# =========================
+
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+
+# OS FILES
+
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+
+# IDE / EDITOR
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# CACHE
+
+# =========================
+
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+
+# =========================
+
+# TESTING
+
+# =========================
+
+playwright-report/
+test-results/
+coverage-final.json
+
+# =========================
+
+# TAURI / RUST
+
+# =========================
+
+src-tauri/target/
+src-tauri/gen/
+target/
+Cargo.lock
+
+# Keep Cargo.lock for applications if needed
+
+#! Cargo.lock
+
+# =========================
+
+# CEF / PROFILE DATA
+
+# =========================
+
+cef/
+profiles/
+userdata/
+tmp/
+temp/
+
+# =========================
+
+# LOCAL DATABASES
+
+# =========================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+
+# SECURITY / SECRETS
+
+# =========================
+
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# =========================
+
+# DOCKER
+
+# =========================
+
+.docker/
+docker-data/
+
+# =========================
+
+# MISC
+
+# =========================
+
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
