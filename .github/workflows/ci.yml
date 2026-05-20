@@ -1,4 +1,4 @@
-name: ASF CI Pipeline
+same: ASF CI Pipeline
 
 on:
 push:
