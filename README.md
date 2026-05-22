@@ -148,7 +148,7 @@ The visual foundation of ASF represents the convergence of distributed security 
 
 ![ASF Logo](docs/logo.svg)
 
-Identify primitive — A vector-precision emblem featuring a central AI core and distributed node accents, engineered with a dark minimal aesthetic to represent the ManucianTeam defensive paradigm.
+Identify Primitive — A vector-precision emblem featuring a central AI core and distributed node accents, engineered with a dark minimal aesthetic to represent the ManucianTeam defensive paradigm.
 
 Real-Time Security Observability
 The ASF Dashboard provides a high-fidelity interface for monitoring system health and threat evolution. It transforms multidimensional telemetry into actionable intelligence, allowing architects to visualize the "pulse" of the entire infrastructure.
