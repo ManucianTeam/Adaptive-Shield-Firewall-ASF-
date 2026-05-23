@@ -179,7 +179,8 @@ Any offensive, malicious, or unauthorized exploitation of this framework is stri
 # Professional Credits
 
 Developed by: **ManucianTeam**  
-Lead System Architect & Security Research: **manucian-official (L2K)**  
+Lead System Architect & Security Research: **manucian-official (L2K)**
+Maintainer: **manucian-official (L2K)**
 
 Project Classification: Enterprise Behavioral Cyber Defense Framework  
 Core Domains: Adaptive cybersecurity engineering, behavioral anomaly detection, distributed security systems, AI-assisted threat intelligence, concurrency integrity protection, and zero-trust architecture design.
