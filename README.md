@@ -8,6 +8,10 @@ ASF treats all incoming traffic as a **continuous temporal behavioral stream**, 
 
 Unlike conventional Web Application Firewalls (WAFs), which rely on deterministic signature matching and static rule sets, ASF implements a **self-adaptive security orchestration pipeline** capable of dynamically recalibrating detection thresholds based on behavioral drift, system topology evolution, and emergent threat intelligence signals.
 
+![ASF Logo](docs/logo.svg)
+
+Identify Primitive — A vector-precision emblem featuring a central AI core and distributed node accents, engineered with a dark minimal aesthetic to represent the ManucianTeam defensive paradigm.
+
 ---
 
 # Enterprise Security Model
@@ -74,6 +78,10 @@ ASF provides a comprehensive **real-time security observability framework** desi
 
 The telemetry layer supports live risk score visualization, behavioral drift tracking, concurrency anomaly monitoring, distributed node performance analytics, and aggregated threat intelligence streaming. It is fully compatible with OpenTelemetry standards and integrates with Prometheus, Grafana, ELK stack, and enterprise SIEM platforms for centralized security operations.
 
+![ASF dashboard](docs/dashboard.svg)
+
+Observability Module — A high-fidelity interface featuring a Behavioral Drift Chart, Entropy Variance Heatmap, and a Live Telemetry Stream for real-time risk scoring and distributed node status monitoring.
+
 ---
 
 # Cloud-Native Deployment Architecture
@@ -98,6 +106,12 @@ Intelligence Layer: statistical anomaly detection models, entropy-based classifi
 # Security Processing Pipeline
 
 Incoming Request → Edge Filtering Layer → Rate Limiting Engine → Behavioral Fingerprint Construction → Entropy-Based Behavioral Analysis → AI Threat Classification Layer → Concurrency Integrity Validation → Dynamic Risk Scoring Engine → Policy Enforcement Layer → Secure Execution Runtime → Telemetry Logging Pipeline → Threat Intelligence Feedback Loop
+
+![ASF pipeline](docs/pipeline.svg)
+
+◈ Phase A: Architectural Intelligence & Risk Assessment — The Ingress Layer captures raw traffic for entropy analysis before routing it to the ASF Core, where probabilistic algorithms calculate real-time risk scores based on behavioral drift.
+
+◈ Phase B: Autonomous Traffic Orchestration & Mitigation — Verified requests are visualized as amber particles orchestrated toward stable Distributed Nodes, while anomalous threats are forcibly redirected into a Quarantine zone for isolation.
 
 ---
 
@@ -136,35 +150,6 @@ docker-compose up -d
 Development Mode:
 
 npm run start:dev  
-
----
-
-# Visual Asset Placeholders
-
-Enterprise-grade architecture visualization assets to be integrated:
-
-01. Core Identity & Branding
-The visual foundation of ASF represents the convergence of distributed security and adaptive intelligence. The minimalist shield geometry symbolizes robust protection, while the amber-violet core reflects the dynamic risk-scoring engine at the heart of the system:
-
-![ASF Logo](docs/logo.svg)
-
-Identify Primitive — A vector-precision emblem featuring a central AI core and distributed node accents, engineered with a dark minimal aesthetic to represent the ManucianTeam defensive paradigm.
-
-Real-Time Security Observability
-The ASF Dashboard provides a high-fidelity interface for monitoring system health and threat evolution. It transforms multidimensional telemetry into actionable intelligence, allowing architects to visualize the "pulse" of the entire infrastructure.
-
-![ASF dashboard](docs/dashboard.svg)
-
-Observability Module — A high-fidelity interface featuring a Behavioral Drift Chart, Entropy Variance Heatmap, and a Live Telemetry Stream for real-time risk scoring and distributed node status monitoring.
-
-Neural-Behavioral Processing Pipeline
-This advanced schematic visualizes the autonomous decision-making journey of a request. It maps the transition from raw traffic to verified identity, illustrating how the system enforces security without compromising throughput.
-
-![ASF pipeline](docs/pipeline.svg)
-
-◈ Phase A: Architectural Intelligence & Risk Assessment — The Ingress Layer captures raw traffic for entropy analysis before routing it to the ASF Core, where probabilistic algorithms calculate real-time risk scores based on behavioral drift.
-
-◈ Phase B: Autonomous Traffic Orchestration & Mitigation — Verified requests are visualized as amber particles orchestrated toward stable Distributed Nodes, while anomalous threats are forcibly redirected into a Quarantine zone for isolation.
 
 ---
 
