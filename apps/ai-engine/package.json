@@ -83,7 +83,7 @@
 
     "ioredis": "^5.8.1",
 
-    "mongoose": "^8.18.0",
+    "mongoose": "^8.24.2",
 
     "passport": "^0.7.0",
 
